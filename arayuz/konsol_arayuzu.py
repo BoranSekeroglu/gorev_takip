@@ -14,7 +14,7 @@ class KonsolArayuzu:
         }
 
     def menu_goster(self):
-        print("\n--- Görev Takip Sistemi ---")
+        print("\n--- GÖREV YÖNETİM SİSTEMİ ---")
         print("1. Görev Ekle")
         print("2. Görevleri Listele")
         print("3. Görev Tamamla")
